@@ -1,0 +1,17 @@
+# =============================================
+# robots.txt — Fixest (https://www.fixest.in)
+# =============================================
+
+# Allow all crawlers full access
+User-agent: *
+Allow: /
+
+# Block build output and internal tooling folders if exposed
+Disallow: /dist/
+Disallow: /_vite/
+
+# Sitemap location
+Sitemap: https://www.fixest.in/sitemap.xml
+
+# Crawl-delay for well-behaved bots (optional, Google ignores it)
+# Crawl-delay: 5
